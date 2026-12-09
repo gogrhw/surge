@@ -1,7 +1,17 @@
 # Surge YouTube Music rules
 # Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTubeMusic/YouTubeMusic.list
 # Place before google-domain.list for overlapping destinations.
-# USER-AGENT rules require HTTPS MITM on YouTube Music hosts.
+#
+# MITM requirements for USER-AGENT rules on HTTPS (music.youtube.com works without MITM):
+#   Required:
+#     - youtubei.googleapis.com : InnerTube API (feeds, search, player, region/catalog checks)
+#     - *.googlevideo.com       : Audio/video media streams and CDN redirectors
+#   Optional:
+#     - s.youtube.com           : Playback history, stats, and QoE reporting
+#     - i.ytimg.com, lh3.googleusercontent.com, yt3.ggpht.com : Artwork/thumbnails (usually unnecessary)
+#   Avoid MITM on Google auth domains (e.g. accounts.google.com, oauth2.googleapis.com).
+#   Surge [MITM] example (requires trusted CA; auto-quic-block=true blocks QUIC/UDP 443):
+#     hostname = %APPEND% youtubei.googleapis.com, *.googlevideo.com, s.youtube.com
 DOMAIN,music.youtube.com
 USER-AGENT,*YouTubeMusic*
 USER-AGENT,*com.google.ios.youtubemusic*
