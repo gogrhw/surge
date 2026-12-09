@@ -1,5 +1,8 @@
-Surge scripting common manual:
-https://manual.nssurge.com/scripting/common.html
+Surge scripting overview manual:
+https://manual.nssurge.com/scripting/overview.html
+
+Surge scripting JavaScript API reference:
+https://manual.nssurge.com/scripting/api.html
 
 Surge module manual:
-https://manual.nssurge.com/others/module.html
+https://manual.nssurge.com/profile/module.html
