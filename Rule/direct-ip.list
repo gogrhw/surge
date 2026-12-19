@@ -467,6 +467,7 @@ IP-CIDR,15.248.164.0/23,no-resolve
 IP-CIDR,15.248.167.0/28,no-resolve
 IP-CIDR,15.248.167.16/29,no-resolve
 IP-CIDR,15.248.167.24/30,no-resolve
+IP-CIDR,15.248.167.28/31,no-resolve
 IP-CIDR,15.248.168.0/21,no-resolve
 IP-CIDR,15.248.176.0/20,no-resolve
 IP-CIDR,15.248.192.0/29,no-resolve
@@ -1183,6 +1184,7 @@ IP-CIDR,51.100.0.0/15,no-resolve
 IP-CIDR,51.102.0.0/16,no-resolve
 IP-CIDR,51.112.0.0/16,no-resolve
 IP-CIDR,51.118.0.0/16,no-resolve
+IP-CIDR,51.151.0.0/18,no-resolve
 IP-CIDR,51.164.0.0/14,no-resolve
 IP-CIDR,51.168.0.0/15,no-resolve
 IP-CIDR,51.172.0.0/15,no-resolve
@@ -1900,6 +1902,8 @@ IP-CIDR,63.249.128.0/18,no-resolve
 IP-CIDR,63.249.192.0/19,no-resolve
 IP-CIDR,64.7.200.0/21,no-resolve
 IP-CIDR,64.23.0.0/18,no-resolve
+IP-CIDR,64.27.3.0/24,no-resolve
+IP-CIDR,64.27.10.0/24,no-resolve
 IP-CIDR,64.37.64.0/18,no-resolve
 IP-CIDR,64.41.0.0/18,no-resolve
 IP-CIDR,64.66.128.0/22,no-resolve
@@ -5851,6 +5855,7 @@ IP-CIDR6,2001:dd9::/48,no-resolve
 IP-CIDR6,2001:df5:7800::/48,no-resolve
 IP-CIDR6,2001:3fc0:800::/40,no-resolve
 IP-CIDR6,2001:3fc1:4000::/36,no-resolve
+IP-CIDR6,2001:3fc1:6000::/36,no-resolve
 IP-CIDR6,2001:3fc1:8000::/36,no-resolve
 IP-CIDR6,2001:3fc2:8000::/36,no-resolve
 IP-CIDR6,2001:3fc3:800::/40,no-resolve
