@@ -2223,6 +2223,7 @@ IP-CIDR,103.12.184.0/22,no-resolve
 IP-CIDR,103.12.232.0/22,no-resolve
 IP-CIDR,103.13.188.0/23,no-resolve
 IP-CIDR,103.13.244.0/22,no-resolve
+IP-CIDR,103.14.4.0/23,no-resolve
 IP-CIDR,103.14.132.0/22,no-resolve
 IP-CIDR,103.14.136.0/22,no-resolve
 IP-CIDR,103.15.4.0/22,no-resolve
